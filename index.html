@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>쇼츠 상품 모음</title>
+  <meta name="description" content="쇼츠에서 본 생활용품, 디지털 기기, 반려동물용품을 상품명이나 번호로 찾아보세요.">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="products.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="brand" aria-hidden="true"><span></span></div>
+      <h1>쇼츠 상품 모음</h1>
+      <p>이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+    </header>
+    <div class="controls">
+      <label class="search">
+        <i aria-hidden="true"></i>
+        <input type="search" aria-label="상품명 또는 번호 검색" placeholder="상품명 또는 번호 검색" autocomplete="off">
+      </label>
+      <nav aria-label="상품 분류"></nav>
+    </div>
+    <div class="summary">
+      <strong role="status"></strong>
+      <select aria-label="상품 정렬">
+        <option value="default">기본순</option>
+        <option value="number">번호순</option>
+        <option value="title">가나다순</option>
+      </select>
+    </div>
+    <div class="grid"></div>
+    <div class="empty" hidden>검색 결과가 없어요.<button>전체 상품 보기</button></div>
+    <noscript>상품 목록을 보려면 자바스크립트를 켜주세요.</noscript>
+    <footer>영상과 상품의 모델·옵션이 다를 수 있어요. 가격과 재고는 쿠팡에서 확인해 주세요.</footer>
+  </main>
+</body>
+</html>

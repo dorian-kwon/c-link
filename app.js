@@ -1,0 +1,70 @@
+const search = document.querySelector('input');
+const sort = document.querySelector('select');
+const grid = document.querySelector('.grid');
+const nav = document.querySelector('nav');
+const empty = document.querySelector('.empty');
+const statusText = document.querySelector('[role=status]');
+const categories = ['전체', ...new Set(products.map(item => item.category))];
+let selected = '전체';
+
+function normalize(value) {
+  return value.toLowerCase().replace(/\s+/g, '');
+}
+
+function card(item) {
+  const link = document.createElement('a');
+  link.href = item.url;
+  link.target = '_blank';
+  link.rel = 'noopener sponsored';
+  link.innerHTML = '<div class="photo"><img alt="" loading="lazy"><span></span></div><h2></h2><small>쿠팡에서 보기 ↗</small>';
+  link.querySelector('span').textContent = String(item.number).padStart(2, '0');
+  link.querySelector('h2').textContent = item.title;
+  const image = link.querySelector('img');
+  image.addEventListener('error', () => {
+    const fallback = document.createElement('b');
+    fallback.textContent = item.category;
+    image.replaceWith(fallback);
+  });
+  image.src = item.image;
+  if (item.related) {
+    const badge = document.createElement('em');
+    badge.textContent = '유사 상품';
+    link.querySelector('.photo').append(badge);
+  }
+  return link;
+}
+
+function render() {
+  const term = normalize(search.value).replace(/^#/, '');
+  const matches = products.filter(item => {
+    if (selected !== '전체' && item.category !== selected) return false;
+    if (/^\d+$/.test(term)) return item.number === Number(term);
+    return normalize(item.title + item.category).includes(term);
+  });
+  if (sort.value === 'number') matches.sort((a,b) => a.number - b.number);
+  if (sort.value === 'title') matches.sort((a,b) => a.title.localeCompare(b.title, 'ko'));
+  for (const button of nav.children) {
+    button.setAttribute('aria-pressed', String(selected === button.textContent));
+  }
+  statusText.textContent = selected + ' ' + matches.length + '개';
+  grid.replaceChildren(...matches.map(card));
+  empty.hidden = matches.length !== 0;
+}
+
+for (const category of categories) {
+  const button = document.createElement('button');
+  button.textContent = category;
+  button.onclick = () => {
+    selected = category;
+    render();
+  };
+  nav.append(button);
+}
+empty.querySelector('button').onclick = () => {
+  selected = '전체';
+  search.value = '';
+  render();
+};
+search.addEventListener('input', render);
+sort.addEventListener('change', render);
+render();
