@@ -42,6 +42,7 @@ function render() {
     return normalize(item.title + item.category).includes(term);
   });
   if (sort.value === 'number') matches.sort((a,b) => a.number - b.number);
+  if (sort.value === 'number-desc') matches.sort((a,b) => b.number - a.number);
   if (sort.value === 'title') matches.sort((a,b) => a.title.localeCompare(b.title, 'ko'));
   for (const button of nav.children) {
     button.setAttribute('aria-pressed', String(selected === button.textContent));
