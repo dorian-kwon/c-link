@@ -17,7 +17,7 @@ function card(item) {
   link.target = '_blank';
   link.rel = 'noopener sponsored';
   link.innerHTML = '<div class="photo"><img alt="" loading="lazy"><span></span></div><h2></h2><small>쿠팡에서 보기 ↗</small>';
-  link.querySelector('span').textContent = String(item.number).padStart(2, '0');
+  link.querySelector('span').textContent = String(item.number).padStart(4, '0');
   link.querySelector('h2').textContent = item.title;
   const image = link.querySelector('img');
   image.addEventListener('error', () => {
@@ -38,7 +38,7 @@ function render() {
   const term = normalize(search.value).replace(/^#/, '');
   const matches = products.filter(item => {
     if (selected !== '전체' && item.category !== selected) return false;
-    if (/^\d+$/.test(term)) return item.number === Number(term);
+    if (/^\d+번?$/.test(term)) return item.number === parseInt(term, 10);
     return normalize(item.title + item.category).includes(term);
   });
   if (sort.value === 'number') matches.sort((a,b) => a.number - b.number);
