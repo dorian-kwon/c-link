@@ -73,6 +73,10 @@ render();
 const modal = document.querySelector('dialog');
 const direct = modal.querySelector('.direct');
 const homeTitle = document.title;
+// Product numbers map to Manmul uploads only. Update visibility on publication.
+const shorts = new Map([
+  [1, { id: 'VXVVLGtSB-s', private: true }]
+]);
 function productPath(item) {
   return '/product/' + String(item.number).padStart(4, '0');
 }
@@ -86,6 +90,18 @@ function showProduct(item) {
   photo.querySelector('img').loading = 'eager';
   modal.querySelector('.preview').replaceChildren(photo);
   direct.href = item.url;
+  const video = shorts.get(item.number);
+  const watch = modal.querySelector('.short');
+  const availability = modal.querySelector('.availability');
+  if (video) {
+    watch.href = 'https://www.youtube.com/shorts/' + video.id;
+    watch.removeAttribute('aria-disabled');
+    availability.textContent = video.private ? '현재 비공개 영상으로, 시청 권한이 필요해요.' : '';
+  } else {
+    watch.removeAttribute('href');
+    watch.setAttribute('aria-disabled', 'true');
+    availability.textContent = '이 상품의 쇼츠는 준비 중이에요.';
+  }
   modal.showModal();
 }
 function syncRoute() {

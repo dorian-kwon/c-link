@@ -6,9 +6,9 @@
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>만물상사 · 쇼츠 상품 모음</title>
   <meta name="description" content="쇼츠에서 본 생활용품, 디지털 기기, 반려동물용품을 상품명이나 번호로 찾아보세요.">
-  <link rel="stylesheet" href="/style.css?v=8">
+  <link rel="stylesheet" href="/style.css?v=9">
   <script defer src="/products.js?v=6"></script>
-  <script defer src="/app.js?v=8"></script>
+  <script defer src="/app.js?v=9"></script>
 </head>
 <body>
   <main>
@@ -45,7 +45,11 @@
       <b></b>
       <h2 id="product-title"></h2>
       <p class="notice"></p>
-      <a class="direct" target="_blank" rel="noopener sponsored">쿠팡에서 보기 (새 탭) ↗</a>
+      <div class="actions">
+        <a class="direct" target="_blank" rel="noopener sponsored">쿠팡 가기 ↗</a>
+        <a class="short" target="_blank" rel="noopener" aria-disabled="true">쇼츠 보기</a>
+      </div>
+      <p class="availability"></p>
     </div>
   </dialog>
 </body>
