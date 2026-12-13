@@ -72,18 +72,11 @@ render();
 
 const modal = document.querySelector('dialog');
 const direct = modal.querySelector('.direct');
-const message = modal.querySelector('.transfer');
 const homeTitle = document.title;
-let pending;
 function productPath(item) {
   return '/product/' + String(item.number).padStart(4, '0');
 }
-function stopTransfer() {
-  clearTimeout(pending);
-  message.textContent = '아래에서 쿠팡 상품을 확인할 수 있어요.';
-}
-function showProduct(item, auto = true) {
-  stopTransfer();
+function showProduct(item) {
   const path = productPath(item);
   document.title = item.title + ' · ' + homeTitle;
   modal.querySelector('b').textContent = path.slice(-4) + '  ·  ' + item.category;
@@ -94,37 +87,22 @@ function showProduct(item, auto = true) {
   modal.querySelector('.preview').replaceChildren(photo);
   direct.href = item.url;
   modal.showModal();
-  if (!auto) return;
-  message.textContent = '쿠팡 상품 페이지로 이동합니다…';
-  // Mark this history entry before leaving, including on browsers without bfcache.
-  history.replaceState({...history.state, visited:true}, '', location.href);
-  pending = setTimeout(() => {
-    if (modal.open && location.pathname.replace(/\/$/, "") === path) {
-      stopTransfer();
-      location.assign(item.url);
-    }
-  }, 350);
 }
 function syncRoute() {
-  stopTransfer();
   const item = products.find(p => productPath(p) === location.pathname.replace(/\/$/, ''));
   if (item) {
-    const back = performance.getEntriesByType('navigation')[0]?.type === 'back_forward';
-    showProduct(item, !back && !history.state?.visited);
+    showProduct(item);
   } else {
     modal.close();
     document.title = homeTitle;
   }
 }
 function dismiss() {
-  stopTransfer();
   history.replaceState(null, '', '/');
   syncRoute();
 }
 modal.querySelector('button').onclick = dismiss;
 modal.oncancel = event => { event.preventDefault(); dismiss(); };
 modal.onclick = event => { if (event.target === modal) dismiss(); };
-direct.onclick = stopTransfer;
 window.addEventListener('popstate', syncRoute);
-window.addEventListener('pagehide', stopTransfer);
 syncRoute();
