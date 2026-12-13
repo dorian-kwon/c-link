@@ -13,14 +13,10 @@ function normalize(value) {
 
 function card(item) {
   const link = document.createElement('a');
-  link.href = productPath(item);
-  link.onclick = event => {
-    if (event.button || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-    event.preventDefault();
-    history.pushState({fromList:true}, '', link.href + '/');
-    showProduct(item);
-  };
-  link.innerHTML = '<div class="photo"><img alt="" loading="lazy"><span></span></div><h2></h2><small>쿠팡으로 이동 ↗</small>';
+  link.href = item.url;
+  link.target = '_blank';
+  link.rel = 'noopener sponsored';
+  link.innerHTML = '<div class="photo"><img alt="" loading="lazy"><span></span></div><h2></h2><small>쿠팡에서 보기 (새 탭) ↗</small>';
   link.querySelector('span').textContent = String(item.number).padStart(4, '0');
   link.querySelector('h2').textContent = item.title;
   const image = link.querySelector('img');
@@ -122,11 +118,8 @@ function syncRoute() {
 }
 function dismiss() {
   stopTransfer();
-  if (history.state?.fromList) history.back();
-  else {
-    history.replaceState(null, '', '/');
-    syncRoute();
-  }
+  history.replaceState(null, '', '/');
+  syncRoute();
 }
 modal.querySelector('button').onclick = dismiss;
 modal.oncancel = event => { event.preventDefault(); dismiss(); };
