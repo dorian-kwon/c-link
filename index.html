@@ -6,9 +6,9 @@
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>쇼츠 상품 모음</title>
   <meta name="description" content="쇼츠에서 본 생활용품, 디지털 기기, 반려동물용품을 상품명이나 번호로 찾아보세요.">
-  <link rel="stylesheet" href="style.css">
-  <script defer src="products.js"></script>
-  <script defer src="app.js?v=5"></script>
+  <link rel="stylesheet" href="/style.css?v=6">
+  <script defer src="/products.js?v=6"></script>
+  <script defer src="/app.js?v=6"></script>
 </head>
 <body>
   <main>
@@ -38,5 +38,16 @@
     <noscript>상품 목록을 보려면 자바스크립트를 켜주세요.</noscript>
     <footer>영상과 상품의 모델·옵션이 다를 수 있어요. 가격과 재고는 쿠팡에서 확인해 주세요.</footer>
   </main>
+  <dialog aria-labelledby="product-title">
+    <button class="close" aria-label="닫기" autofocus>×</button>
+    <div class="preview"></div>
+    <div class="details">
+      <b></b>
+      <h2 id="product-title"></h2>
+      <p class="notice"></p>
+      <p class="transfer" role="status"></p>
+      <a class="direct" rel="sponsored">쿠팡에서 보기 ↗</a>
+    </div>
+  </dialog>
 </body>
 </html>
