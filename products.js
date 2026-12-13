@@ -50,7 +50,7 @@ const products = [
   },
   {
     "number": 2,
-    "title": "양말 미끄럼 방지액",
+    "title": "미끄럼 방지액",
     "category": "생활",
     "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRnb9wUaf7QTH2CRNSJCxwjZnC2tRtqsCE7t-VElGPluIc9Oux5VTrHzrEUq3I",
     "url": "https://link.coupang.com/a/jpHbJBzpAW"
