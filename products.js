@@ -476,5 +476,13 @@ const products = [
     "category": "반려동물",
     "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTRgv-zgfftcCxWcbYA87-MnTPnBVdRxRR9W0jVz2djyGgSAmmMX_cgKeKBlCCYB4jaHeq1fQE",
     "url": "https://link.coupang.com/a/jpHftPIBps"
+  },
+  {
+    "number": 69,
+    "title": "길이 조절 병뚜껑 오프너",
+    "category": "주방",
+    "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/5f1a/a27175390b69830137ad2ddb230a1d44ecfc1ce3263250c856d5551b08b5.jpg",
+    "url": "https://link.coupang.com/a/jvk991Femq",
+    "related": true
   }
 ];
