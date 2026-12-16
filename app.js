@@ -94,7 +94,7 @@ function showProduct(item) {
   if (video) {
     watch.href = 'https://www.youtube.com/shorts/' + video.id;
     watch.removeAttribute('aria-disabled');
-    availability.textContent = '공개 전에는 영상이 재생되지 않을 수 있어요.';
+    availability.textContent = '';
   } else {
     watch.removeAttribute('href');
     watch.setAttribute('aria-disabled', 'true');
