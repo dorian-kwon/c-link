@@ -31,12 +31,8 @@ function card(item) {
     fallback.textContent = item.category;
     image.replaceWith(fallback);
   });
-  image.src = item.image;
-  if (item.related) {
-    const badge = document.createElement('em');
-    badge.textContent = '유사 상품';
-    link.querySelector('.photo').append(badge);
-  }
+  image.alt = item.title;
+  image.src = item.number === 70 ? '/thumbnails/0070.jpg' : item.image;
   return link;
 }
 
