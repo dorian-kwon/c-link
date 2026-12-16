@@ -4,7 +4,13 @@ const grid = document.querySelector('.grid');
 const nav = document.querySelector('nav');
 const empty = document.querySelector('.empty');
 const statusText = document.querySelector('[role=status]');
-const categories = ['전체', ...new Set(products.map(item => item.category))];
+// Only link the current Manmul uploads. Keep the full product archive in products.js.
+const shorts = new Map([
+  [69, {id: 'Fu28Lrt9Ypc'}],
+  [70, {id: 'QSXyY03pmPU'}]
+]);
+const listed = products.filter(item => shorts.has(item.number));
+const categories = ['전체', ...new Set(listed.map(item => item.category))];
 let selected = '전체';
 
 function normalize(value) {
@@ -36,7 +42,7 @@ function card(item) {
 
 function render() {
   const term = normalize(search.value).replace(/^#/, '');
-  const matches = products.filter(item => {
+  const matches = listed.filter(item => {
     if (selected !== '전체' && item.category !== selected) return false;
     if (/^\d+번?$/.test(term)) return item.number === parseInt(term, 10);
     return normalize(item.title + item.category).includes(term);
@@ -73,10 +79,6 @@ render();
 const modal = document.querySelector('dialog');
 const direct = modal.querySelector('.direct');
 const homeTitle = document.title;
-// Product numbers map to Manmul uploads only. Update visibility on publication.
-const shorts = new Map([
-  [1, { id: 'VXVVLGtSB-s', private: true }]
-]);
 function productPath(item) {
   return '/product/' + String(item.number).padStart(4, '0');
 }
@@ -96,7 +98,7 @@ function showProduct(item) {
   if (video) {
     watch.href = 'https://www.youtube.com/shorts/' + video.id;
     watch.removeAttribute('aria-disabled');
-    availability.textContent = video.private ? '현재 비공개 영상으로, 시청 권한이 필요해요.' : '';
+    availability.textContent = '공개 전에는 영상이 재생되지 않을 수 있어요.';
   } else {
     watch.removeAttribute('href');
     watch.setAttribute('aria-disabled', 'true');
@@ -105,7 +107,7 @@ function showProduct(item) {
   modal.showModal();
 }
 function syncRoute() {
-  const item = products.find(p => productPath(p) === location.pathname.replace(/\/$/, ''));
+  const item = listed.find(p => productPath(p) === location.pathname.replace(/\/$/, ''));
   if (item) {
     showProduct(item);
   } else {
