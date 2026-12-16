@@ -484,5 +484,13 @@ const products = [
     "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/5f1a/a27175390b69830137ad2ddb230a1d44ecfc1ce3263250c856d5551b08b5.jpg",
     "url": "https://link.coupang.com/a/jvk991Femq",
     "related": true
+  },
+  {
+    "number": 70,
+    "title": "나선형 이불걸이",
+    "category": "생활",
+    "image": "https://ads-partners.coupang.com/image1/25Cr4yU_xu6Z59Et25esZF4gYq-KOeawIqu27U6_umMzRx54pCW-eAdqSf_mfzIoAwv_cqfzGYL4ReI_H2ChrQ24iAdyD6zF-KVYoniWpS2Eg3gqrPfJkXKEQJAc8VLbaaSdZ2Qy6mnC3PnYlBJdK4TyUDzumlOIrtWuUGcmS1pn2dX_OxaKEyULMCgw6BdsSoYPfbrXxlaRUPMncEAgiriVj3kKA3jFhON6xf6QdFnojNwLHJ8kqMcx023HCHkoPo9hLdqKWLR3Hin8lJIpl1yEEaZebA_QjqtroE2Rdg6zz9T31f5elmHmVoAkAqrhTF84iuO_eN6RX3ws3qSka6dKg5Sm1qu84XtTjXSNEmbwgGUpN__VqwXY8WDmyDZkSokQ3EeZzE-JgEVWjpn6tpFeFgEP7u_No6XMhQ1QBndcu04iR_Eotl7eUBX4Hsbcfvk3wjtzpxNHzdOjvnaNqwkFi3KpO24Y-jmVsSiXbX8ZoXhH8DHF7bDDDHCl6vCD-QR0IuBMxQ==",
+    "url": "https://link.coupang.com/a/jwVjuJjzEW",
+    "related": true
   }
 ];
