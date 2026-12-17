@@ -10,7 +10,7 @@ const products = [
     "number": 1,
     "title": "가방 청소 실리콘 볼",
     "category": "생활",
-    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQ4LHdnjMtfoEL7oRJko7jEy43acWy5XhEEU-bugIsd5BMkHW8GN0lkHYwhn3Xbj8DkqAjxRNUn",
+    "image": "/thumbnails/0001.jpg",
     "url": "https://link.coupang.com/a/jpHbI76YKG"
   },
   {
