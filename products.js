@@ -478,6 +478,14 @@ const products = [
     "url": "https://link.coupang.com/a/jpHftPIBps"
   },
   {
+    "number": 72,
+    "title": "실리콘 냉동 소분틀 4구",
+    "category": "주방",
+    "image": "/thumbnails/0072.jpg",
+    "url": "https://link.coupang.com/a/jyDTI9UYAm",
+    "related": true
+  },
+  {
     "number": 69,
     "title": "길이 조절 병뚜껑 오프너",
     "category": "주방",
