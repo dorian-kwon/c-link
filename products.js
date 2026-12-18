@@ -1,5 +1,12 @@
 const products = [
   {
+    "number": 5,
+    "title": "똑딱이 단추 펀칭 키트",
+    "category": "생활",
+    "image": "/thumbnails/0005.jpg",
+    "url": "https://link.coupang.com/a/jpHda87TYi"
+  },
+  {
     "number": 24,
     "title": "무선 충전 발열 도시락",
     "category": "주방",
@@ -117,13 +124,6 @@ const products = [
     "category": "생활",
     "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcScuKW4uAo-a_T9T2jCj3Jt8pmUvbnIsvfFYcWPGdN9h30GpzvlOEJUyWYqba0b_FMw-ZAFbcxx",
     "url": "https://link.coupang.com/a/jpHdaHjddZ"
-  },
-  {
-    "number": 5,
-    "title": "똑딱이 단추 펀칭 키트",
-    "category": "생활",
-    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSEfm2Hsq4Q8E7PcoFWXXvg_3-bqM4c77X4rb8Fa9-Po5-NIZ8r6xS7CNNemKy5imp3YXm-wCyw",
-    "url": "https://link.coupang.com/a/jpHda87TYi"
   },
   {
     "number": 6,
