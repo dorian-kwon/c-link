@@ -1,5 +1,12 @@
 const products = [
   {
+    "number": 6,
+    "title": "의류 수선 테이프",
+    "category": "생활",
+    "image": "/thumbnails/0006.jpg",
+    "url": "https://link.coupang.com/a/jpHdbmdHxI"
+  },
+  {
     "number": 5,
     "title": "똑딱이 단추 펀칭 키트",
     "category": "생활",
@@ -124,13 +131,6 @@ const products = [
     "category": "생활",
     "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcScuKW4uAo-a_T9T2jCj3Jt8pmUvbnIsvfFYcWPGdN9h30GpzvlOEJUyWYqba0b_FMw-ZAFbcxx",
     "url": "https://link.coupang.com/a/jpHdaHjddZ"
-  },
-  {
-    "number": 6,
-    "title": "의류 수선 테이프",
-    "category": "생활",
-    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRrjqX-ekViA03n0jbQ5Ko6LJwj01MN2x2F21dGwxYnXpSYVb9P1FVSFR5ceSIfEGub-mOw8Ec",
-    "url": "https://link.coupang.com/a/jpHdbmdHxI"
   },
   {
     "number": 7,

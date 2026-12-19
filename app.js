@@ -6,6 +6,7 @@ const empty = document.querySelector('.empty');
 const statusText = document.querySelector('[role=status]');
 // Only link the current Manmul uploads. Keep the full product archive in products.js.
 const shorts = new Map([
+  [6, {id: '4VJIidVizhM'}],
   [5, {id: 'FI3YnyRSbyg'}],
   [1, {id: 'kl6Xvw8QJJk'}],
   [72, {id: 'Fe8LjkTIHY0'}],
