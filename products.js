@@ -1,5 +1,12 @@
 const products = [
   {
+    "number": 10,
+    "title": "튜브 압착 짜개",
+    "category": "생활",
+    "image": "/thumbnails/0010.jpg",
+    "url": "https://link.coupang.com/a/jBKQJoBRaS"
+  },
+  {
     "number": 6,
     "title": "의류 수선 테이프",
     "category": "생활",
@@ -152,13 +159,6 @@ const products = [
     "category": "패션",
     "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRlzWK3BKPHP2gUGiSBknFFrHemI0VdtBOjJz7qttQWITyDCib3G6tdw2svX9BF8KlOft9BMACS",
     "url": "https://link.coupang.com/a/jpHdjllfVs"
-  },
-  {
-    "number": 10,
-    "title": "튜브 압착 짜개",
-    "category": "생활",
-    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSE0Zix8vuqrB0zoEe-C-bvWdjaMvR-kxRA2EfRw-a3it2Yz2ZpSKxY2WRkcm901LBHDKXfThwx",
-    "url": "https://link.coupang.com/a/jpHdq5kWSy"
   },
   {
     "number": 11,
