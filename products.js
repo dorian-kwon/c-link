@@ -1,5 +1,12 @@
 const products = [
   {
+    "number": 30,
+    "title": "강아지 LED 날개 프로젝터",
+    "category": "반려동물",
+    "image": "/thumbnails/0030.jpg",
+    "url": "https://link.coupang.com/a/jpHdRXykpg"
+  },
+  {
     "number": 28,
     "title": "오토바이 헬멧 와이퍼",
     "category": "차량",
@@ -47,13 +54,6 @@ const products = [
     "category": "문구",
     "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRU6_A-AHzumuxBChWH1aPXtEU7aKE3ixH7nZPsT_6PNdG1HXVy-yXZrVhrTUbhIl69xmwcQ68",
     "url": "https://link.coupang.com/a/jpHdJJXeoe"
-  },
-  {
-    "number": 30,
-    "title": "LED 날개 프로젝터",
-    "category": "반려동물",
-    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcS63xrHXT4i1vy0ntzwxqgKViRevnM3D9zAAGAij4CuaIS_jlrPzWdtz61XLMo",
-    "url": "https://link.coupang.com/a/jpHdRXykpg"
   },
   {
     "number": 51,
