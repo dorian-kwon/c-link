@@ -1,5 +1,12 @@
 const products = [
   {
+    "number": 28,
+    "title": "오토바이 헬멧 와이퍼",
+    "category": "차량",
+    "image": "/thumbnails/0028.jpg",
+    "url": "https://link.coupang.com/a/jpHdRarIT6"
+  },
+  {
     "number": 10,
     "title": "튜브 압착 짜개",
     "category": "생활",
@@ -244,13 +251,6 @@ const products = [
     "category": "생활",
     "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQw90mF9E7JZ0oZfVZkoOiLKh9qkxFW3mJG3QgQG6QbHN-wx-bsSkTtfDYsMcoQrmBpGpFxMOp4",
     "url": "https://link.coupang.com/a/jpHdHNoPD2"
-  },
-  {
-    "number": 28,
-    "title": "오토바이 헬멧 와이퍼",
-    "category": "차량",
-    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSLHqS2PrAKJFpa1B6fZBo90aaX-e4wXHoiYrN-War2CAqIE5NDSz_mCQtM39CUnaBN80x26yBC",
-    "url": "https://link.coupang.com/a/jpHdRarIT6"
   },
   {
     "number": 29,
