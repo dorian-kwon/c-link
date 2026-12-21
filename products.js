@@ -1,5 +1,12 @@
 const products = [
   {
+    "number": 39,
+    "title": "스마트폰 화면 확대기",
+    "category": "디지털",
+    "image": "/thumbnails/0039.jpg",
+    "url": "https://link.coupang.com/a/jpHegVFiYm"
+  },
+  {
     "number": 35,
     "title": "반려동물 미스트 브러시",
     "category": "반려동물",
@@ -308,13 +315,6 @@ const products = [
     "category": "패션",
     "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTRy2Y06gknNrehZpNgoTjLVxJpdWeBM_t2MKS-wDrGqQ6T_vjLaSUumnWqr_Y25yc0C84YJtvt",
     "url": "https://link.coupang.com/a/jpHegiNw0i"
-  },
-  {
-    "number": 39,
-    "title": "스마트폰 화면 확대기",
-    "category": "디지털",
-    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTu6TPQGQ8XfNSNp784MoBcVf1oBtX31GCO8QOMVqBegV4mwqeenKoAdQClNxs",
-    "url": "https://link.coupang.com/a/jpHegVFiYm"
   },
   {
     "number": 40,
