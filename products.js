@@ -1,5 +1,12 @@
 const products = [
   {
+    "number": 35,
+    "title": "반려동물 미스트 브러시",
+    "category": "반려동물",
+    "image": "/thumbnails/0035.jpg",
+    "url": "https://link.coupang.com/a/jpHd7QYeTA"
+  },
+  {
     "number": 30,
     "title": "강아지 LED 날개 프로젝터",
     "category": "반려동물",
@@ -89,13 +96,6 @@ const products = [
     "category": "생활",
     "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcR2AvZrtIajuLBJOqMeAjnvdGCiVhdfcPIsPXKCVmz-zv2-QxUfsGYjkVJIqL6MPPGJkAgurRg",
     "url": "https://link.coupang.com/a/jpHeOvsHMi"
-  },
-  {
-    "number": 35,
-    "title": "미스트 브러시",
-    "category": "반려동물",
-    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSJZWCbfr3-avayhj7Vk3yFI6eENF8JaI_jGbnMe4kG8OeWq4CDJlkoUDoV0Ew",
-    "url": "https://link.coupang.com/a/jpHd7QYeTA"
   },
   {
     "number": 46,
