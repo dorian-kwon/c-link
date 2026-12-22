@@ -1,5 +1,12 @@
 const products = [
   {
+    "number": 52,
+    "title": "밸런스 버드 병따개",
+    "category": "주방",
+    "image": "/thumbnails/0052.jpg",
+    "url": "https://link.coupang.com/a/jpHeVKMrPE"
+  },
+  {
     "number": 39,
     "title": "스마트폰 화면 확대기",
     "category": "디지털",
@@ -378,13 +385,6 @@ const products = [
     "category": "디지털",
     "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRoaMIyLDa1Kku2gftD8AlGpgjqz9-ihnG4cU2brMjFWoMo3cdZK54xhOChS4GxbpYQPueA5aIZ",
     "url": "https://link.coupang.com/a/jpHeG0Iejs"
-  },
-  {
-    "number": 52,
-    "title": "밸런스 버드 병따개",
-    "category": "주방",
-    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSfGPz214RNp7xtD-qJoVTorH3Hl3jXQG3m9Mf0ayjfcReMYZFwY_Tfu91mTX0RIV65h3RtioU",
-    "url": "https://link.coupang.com/a/jpHeVKMrPE"
   },
   {
     "number": 53,
