@@ -1,5 +1,12 @@
 const products = [
   {
+    "number": 63,
+    "title": "턱받이 강아지 구명조끼",
+    "category": "반려동물",
+    "image": "/thumbnails/0063.jpg",
+    "url": "https://link.coupang.com/a/jpHfkGxNV6"
+  },
+  {
     "number": 52,
     "title": "밸런스 버드 병따개",
     "category": "주방",
@@ -441,13 +448,6 @@ const products = [
     "category": "반려동물",
     "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSn71S5cAu-pc8awxz8rpF93eLBeN1Kej8sqizDfH-c4AQAJ9qJrN5oWHYsMFIQ9j5HdCKnw9Q2",
     "url": "https://link.coupang.com/a/jpHfdp6D6a"
-  },
-  {
-    "number": 63,
-    "title": "턱받이 강아지 구명조끼",
-    "category": "반려동물",
-    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSfAlPWz1CZJadcvMCXkyxEzH6CWgDbG3uyO8C5og_CIci-Xp5ETdE3XfvPaogVmli7gANM1s0",
-    "url": "https://link.coupang.com/a/jpHfkGxNV6"
   },
   {
     "number": 64,
