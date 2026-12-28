@@ -1,5 +1,12 @@
 const products = [
   {
+    "number": 74,
+    "title": "택배 송장 지우개 겸용 박스 커터",
+    "category": "생활",
+    "image": "/thumbnails/0074.jpg",
+    "url": "https://link.coupang.com/a/jRfDIemWOW"
+  },
+  {
     "number": 47,
     "title": "의류 주름 제거 스프레이",
     "category": "생활",
