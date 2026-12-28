@@ -1,5 +1,12 @@
 const products = [
   {
+    "number": 47,
+    "title": "의류 주름 제거 스프레이",
+    "category": "생활",
+    "image": "/thumbnails/0047.jpg",
+    "url": "https://link.coupang.com/a/jpHeGaxS32"
+  },
+  {
     "number": 63,
     "title": "턱받이 강아지 구명조끼",
     "category": "반려동물",
@@ -371,13 +378,6 @@ const products = [
     "category": "생활",
     "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRnGW6GGkOEh5phKKeme4t-R4geRGPeenuCWWRwEuKJ36Y0Xg_GXhFh6raIuhWanf1RxneXI_A",
     "url": "https://link.coupang.com/a/jpHeynmKZM"
-  },
-  {
-    "number": 47,
-    "title": "의류 주름 제거 스프레이",
-    "category": "생활",
-    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcT4WZQzak-u5Rr5SMqnLX4AAcvrm8_MXqbjDXxgcialiMcqTCTaOPI50ahTJa167JaFFC73cMk",
-    "url": "https://link.coupang.com/a/jpHeGaxS32"
   },
   {
     "number": 48,
