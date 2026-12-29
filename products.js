@@ -1,5 +1,12 @@
 const products = [
   {
+    "number": 102,
+    "title": "접이식 스펀지 밀대걸레",
+    "category": "생활",
+    "image": "/thumbnails/0102.jpg",
+    "url": "https://link.coupang.com/a/jSOI4zGPIr"
+  },
+  {
     "number": 89,
     "title": "지워지는 볼펜",
     "category": "문구",
