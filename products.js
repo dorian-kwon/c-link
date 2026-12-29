@@ -1,5 +1,12 @@
 const products = [
   {
+    "number": 89,
+    "title": "지워지는 볼펜",
+    "category": "문구",
+    "image": "/thumbnails/0089.jpg",
+    "url": "https://link.coupang.com/a/jRO3QHSoV2"
+  },
+  {
     "number": 74,
     "title": "택배 송장 지우개 겸용 박스 커터",
     "category": "생활",
