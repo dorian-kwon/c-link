@@ -1,5 +1,12 @@
 const products = [
   {
+    "number": 105,
+    "title": "강아지 발톱 스크래처",
+    "category": "반려동물",
+    "image": "/thumbnails/0105.jpg",
+    "url": "https://link.coupang.com/a/jSRKs7yCwm"
+  },
+  {
     "number": 102,
     "title": "접이식 스펀지 밀대걸레",
     "category": "생활",
