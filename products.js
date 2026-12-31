@@ -1,5 +1,12 @@
 const products = [
   {
+    "number": 106,
+    "title": "매트리스 시트 고정 클립",
+    "category": "생활",
+    "image": "/thumbnails/0106.jpg",
+    "url": "https://link.coupang.com/a/jVk2SFZa8G"
+  },
+  {
     "number": 105,
     "title": "강아지 발톱 스크래처",
     "category": "반려동물",
