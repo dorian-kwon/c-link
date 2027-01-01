@@ -1,5 +1,12 @@
 const products = [
   {
+    "number": 107,
+    "title": "나선형 착시 피젯토이",
+    "category": "취미",
+    "image": "/thumbnails/0107.png",
+    "url": "https://link.coupang.com/a/jVDddvIuRM"
+  },
+  {
     "number": 106,
     "title": "매트리스 시트 고정 클립",
     "category": "생활",
