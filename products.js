@@ -1,5 +1,12 @@
 const products = [
   {
+    "number": 108,
+    "title": "가구 리프트 핸드자키",
+    "category": "생활",
+    "image": "/thumbnails/0108.png",
+    "url": "https://link.coupang.com/a/jYRqS4o6mG"
+  },
+  {
     "number": 107,
     "title": "나선형 착시 피젯토이",
     "category": "취미",
